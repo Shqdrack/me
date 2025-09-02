@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Your Name — Portfolio</title>
+    <meta name="description" content="Designer/Engineer portfolio of Your Name. Projects, experience, and contact." />
+    <meta property="og:title" content="Your Name — Portfolio" />
+    <meta property="og:description" content="Projects, experience, and contact." />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>💼</text></svg>" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#home" aria-label="Home">
+          <span class="brand-mark" aria-hidden="true">●</span>
+          <span class="brand-text">Your Name</span>
+        </a>
+        <nav class="site-nav" aria-label="Primary">
+          <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu">
+            <span class="sr-only">Toggle navigation</span>
+            ☰
+          </button>
+          <ul id="nav-menu" class="nav-list">
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li>
+              <button id="theme-toggle" class="button button-ghost" type="button" aria-label="Toggle theme">🌙</button>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="site-main">
+      <section id="home" class="section hero">
+        <div class="container hero-inner">
+          <div class="hero-content">
+            <h1 class="hero-title">Hi, I’m <span class="accent">Your Name</span>.</h1>
+            <p class="hero-subtitle">
+              I build delightful, accessible web experiences. Currently focused on modern front‑end, design systems, and performance.
+            </p>
+            <div class="hero-ctas">
+              <a class="button" href="#projects">View projects</a>
+              <a class="button button-ghost" href="#contact">Get in touch</a>
+            </div>
+          </div>
+          <div class="hero-media" aria-hidden="true">
+            <div class="avatar">YN</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="container">
+          <header class="section-header">
+            <h2>Projects</h2>
+            <p>Selected work that showcases product thinking, polish, and impact.</p>
+          </header>
+          <div class="grid projects-grid">
+            <article class="card project-card">
+              <div class="card-media" aria-hidden="true"></div>
+              <div class="card-body">
+                <h3 class="card-title">Project Alpha</h3>
+                <p class="card-text">Design system for a multi‑brand platform. Improved shipping velocity by 40%.</p>
+                <div class="card-meta">
+                  <span>React</span>
+                  <span>TypeScript</span>
+                  <span>Storybook</span>
+                </div>
+                <div class="card-actions">
+                  <a class="button button-small" href="#">Case study</a>
+                  <a class="button button-small button-ghost" href="#">Live</a>
+                </div>
+              </div>
+            </article>
+            <article class="card project-card">
+              <div class="card-media" aria-hidden="true"></div>
+              <div class="card-body">
+                <h3 class="card-title">Project Beta</h3>
+                <p class="card-text">Performance overhaul for an e‑commerce app. Cut LCP from 4.2s to 1.8s.</p>
+                <div class="card-meta">
+                  <span>Next.js</span>
+                  <span>Edge</span>
+                  <span>Analytics</span>
+                </div>
+                <div class="card-actions">
+                  <a class="button button-small" href="#">Case study</a>
+                  <a class="button button-small button-ghost" href="#">Repo</a>
+                </div>
+              </div>
+            </article>
+            <article class="card project-card">
+              <div class="card-media" aria-hidden="true"></div>
+              <div class="card-body">
+                <h3 class="card-title">Project Gamma</h3>
+                <p class="card-text">Accessibility audit and remediation. Achieved WCAG 2.2 AA compliance.</p>
+                <div class="card-meta">
+                  <span>ARIA</span>
+                  <span>Testing</span>
+                  <span>Automation</span>
+                </div>
+                <div class="card-actions">
+                  <a class="button button-small" href="#">Report</a>
+                  <a class="button button-small button-ghost" href="#">Notes</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="experience" class="section">
+        <div class="container">
+          <header class="section-header">
+            <h2>Experience</h2>
+            <p>Roles where I led projects end‑to‑end and shipped measurable outcomes.</p>
+          </header>
+          <ul class="timeline">
+            <li class="timeline-item">
+              <div class="timeline-meta">2023 — Present</div>
+              <div class="timeline-content">
+                <h3>Senior Front‑End Engineer · Acme Co</h3>
+                <p>Shipped web app used by 1M+ users. Established performance budgets and CI checks.</p>
+              </div>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-meta">2021 — 2023</div>
+              <div class="timeline-content">
+                <h3>Design Engineer · Startify</h3>
+                <p>Built component library with theming and tokens, used across 6 products.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="container">
+          <header class="section-header">
+            <h2>About</h2>
+            <p>A bit about how I think and work.</p>
+          </header>
+          <div class="about">
+            <p>
+              I enjoy bridging design and engineering to ship cohesive products. I focus on clarity, accessibility, and sustainable systems.
+            </p>
+            <p>
+              Outside of work I tinker with generative art and mentor folks new to the industry.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <div class="container">
+          <header class="section-header">
+            <h2>Contact</h2>
+            <p>Say hello or ask for a résumé.</p>
+          </header>
+          <form class="contact-form" action="https://formspree.io/f/your-id" method="POST">
+            <div class="form-row">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" required />
+            </div>
+            <div class="form-row">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" required />
+            </div>
+            <div class="form-row">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" required></textarea>
+            </div>
+            <div class="form-actions">
+              <button class="button" type="submit">Send</button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© <span id="year"></span> Your Name</p>
+        <ul class="social">
+          <li><a href="https://github.com/yourname" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/yourname/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="mailto:you@example.com">Email</a></li>
+        </ul>
+      </div>
+    </footer>
+
+    <script src="./script.js" defer></script>
+  </body>
+  </html>
+
